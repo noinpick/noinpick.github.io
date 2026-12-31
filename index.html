@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>노인픽 픽업 일정</title>
+<meta name="description" content="원신, 젠존제, 명조, 스타레일 픽업 일정을 한눈에">
+<meta property="og:type" content="website">
+<meta property="og:title" content="노인픽 픽업 일정">
+<meta property="og:description" content="원신, 젠존제, 명조, 스타레일 픽업 일정을 한눈에">
+<meta property="og:image" content="https://noinpick.github.io/faces/grandpa.png">
+<link rel="icon" type="image/png" href="faces/grandpa.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#061220;color:#fff;color-scheme:dark;font:16px/1.45 "Noto Sans KR",sans-serif;overflow-x:clip}
+h1,h2,button,b,.day{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400}
+.wrap{max-width:960px;margin:auto;padding:0 16px 40px}
+header{display:flex;align-items:end;justify-content:space-between;padding-top:10px}
+h1{font-size:clamp(32px,8vw,46px);line-height:1.05;margin:0 0 12px}header img{width:78px;display:block}
+nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+button{border:0;cursor:pointer;color:inherit;font-size:17px}
+nav button{min-height:48px;border-radius:12px;background:#171d2c;color:#c3cbdc;padding:0 2px}
+nav button[aria-pressed=true]{background:#ffd400;color:#111}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.pick{background:#171d2c;border-radius:14px;padding:10px 14px 8px;margin-top:10px}
+.pick div{display:flex;align-items:center;justify-content:space-between;min-height:44px}
+.day{font-size:22px}.day small{font:400 15px "Noto Sans KR",sans-serif;color:#c3cbdc;margin-left:8px}
+#back{background:#2f3a55;border-radius:10px;min-height:44px;padding:0 14px}
+input{width:100%;height:44px;margin:0;accent-color:#ffd400;cursor:pointer;display:block}
+[hidden]{display:none!important}.ver{display:flex;align-items:center;gap:10px;margin:10px 0 0;padding:10px 14px;border-radius:14px;background:#171d2c;font:400 18px/1.3 Jua,sans-serif}.ver i{font-style:normal;background:#d92f2f;border-radius:8px;padding:3px 10px}.ver span{margin-left:auto;color:#ffd400}
+.grp{margin-top:12px;background:#171d2c;border-radius:16px;padding:10px 12px 12px}.grp .card{background:#0c1322}
+h2{font-size:21px;line-height:1.2;margin:0 0 9px;display:flex;align-items:center;gap:7px}h2 em{font-style:normal}h2 small{font:400 14px "Noto Sans KR",sans-serif;color:#c3cbdc}
+h2 span{margin-left:auto;font-size:16px;background:#ffd400;color:#111;border-radius:9px;padding:3px 11px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}
+.card{position:relative;display:flex;flex-direction:column;padding:0;border-radius:16px;overflow:hidden;background:#171d2c;text-align:center;border:2px solid var(--c)}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:#0c1322}
+.card .vid{position:absolute;top:6px;right:6px;background:#000b;border-radius:8px;font:500 13px/22px "Noto Sans KR",sans-serif;padding:0 7px}
+.card .gm{position:absolute;top:6px;left:6px;background:#000b;border-radius:8px;font:500 13px/22px "Noto Sans KR",sans-serif;padding:0 7px}
+.bar{position:relative;flex:1;width:100%;padding:8px 4px 9px;background:#0c1322;display:flex;flex-direction:column;justify-content:center;text-shadow:0 1px 3px #000,0 0 5px #000}
+.bar::before{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);background:color-mix(in srgb,var(--c) 62%,#0c1322);transition:width .2s}
+.open .bar::before{width:100%;-webkit-mask:linear-gradient(90deg,#000 30%,transparent);mask:linear-gradient(90deg,#000 30%,transparent)}
+.bar>*{position:relative}.bar b{font-size:19px;line-height:1.15;word-break:keep-all}.bar strong{font:400 17px/1.3 Jua,sans-serif}
+.bar span{font:400 14px/1.35 "Noto Sans KR",sans-serif}
+.next .card img{opacity:.6}.none{color:#c3cbdc;margin:0}
+dialog{border:0;border-radius:18px;background:#171d2c;color:#fff;width:min(420px,calc(100vw - 32px));padding:18px}
+dialog::backdrop{background:#000b}
+.top{display:flex;gap:14px;align-items:center}.top img{width:92px;height:92px;border-radius:14px;object-fit:cover;border:2px solid var(--c)}.top b{font-size:25px;line-height:1.15;display:block}
+dialog a,dialog button{display:block;width:100%;min-height:48px;border-radius:12px;margin-top:10px;text-align:center;font:400 18px/48px Jua,sans-serif;text-decoration:none}
+dialog a{background:#ffd400;color:#111}dialog button{background:#2f3a55}dialog p{margin:14px 0 0;color:#c3cbdc}
+footer{display:flex;flex-wrap:wrap;gap:0 20px;justify-content:space-between;align-items:center;color:#aab4c8;font-size:14px;margin-top:18px}footer a{color:#ffd400;line-height:44px;font-size:16px}
+@media(max-width:560px){.cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.bar b{font-size:16px}.bar strong{font-size:15px}.bar span{font-size:13px}nav button{font-size:16px}.card{border-radius:13px}.card .vid,.card .gm{top:4px;padding:0 5px}.card .vid{right:4px}.card .gm{left:4px}}
+@media(prefers-reduced-motion:reduce){.bar::before{transition:none}}
+</style></head><body><div class="wrap">
+<header><h1>픽업 일정</h1><img src="faces/grandpa.png" alt="노인픽 할배"></header>
+<nav id="tabs" aria-label="게임 고르기"></nav>
+<div class="pick"><div><span class="day" id="day" aria-live="polite"></span><button id="back" hidden>오늘로</button></div>
+<input type="range" id="date" min="0" max="30" value="0" aria-label="날짜 옮기기"></div>
+<p class="ver" id="ver" hidden></p><main id="view">불러오는 중</main>
+<footer><span id="upd"></span><a href="https://www.youtube.com/@noinpick">노인픽 유튜브</a></footer>
+</div><dialog id="info" aria-label="캐릭터 픽업 정보"></dialog>
+<script>
+{
+const $=i=>document.getElementById(i),DAY=864e5,esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const num=s=>s?Date.parse(s+'T00:00:00Z')/DAY:null,today=Math.floor((Date.now()+9*36e5)/DAY),D=n=>new Date(n*DAY);
+const md=n=>(D(n).getUTCMonth()+1)+'.'+D(n).getUTCDate(),kd=n=>`${D(n).getUTCMonth()+1}월 ${D(n).getUTCDate()}일 ${'일월화수목금토'[D(n).getUTCDay()]}`;
+let games=[],all=[],game='',at=today;
+const range=c=>(c.s===null?'':md(c.s)+' ')+'~ '+(c.e===null?'확인 중':md(c.e));
+const left=c=>c.s!==null&&c.s>at?(c.s-at)+'일 뒤 시작':c.e===null?'진행 중':c.e===at?(at===today?'오늘 끝':'이날 끝'):(c.e-at)+'일 남음';
+function card(c){const on=c.s===null||c.s<=at,w=!on?0:c.e===null?100:Math.max(6,Math.min(100,(at-(c.s??at)+1)/(c.e-(c.s??at)+1)*100));
+ return `<button class="card ${on&&c.e===null?'open':''}" data-i="${c.i}" style="--c:${esc(c.color)};--w:${w}%"><img src="faces/${esc(c.face)}.png" alt="">${c.videos?'<span class="vid">공략</span>':''}<div class="bar"><b>${esc(c.name)}</b><strong>${left(c)}</strong><span>${range(c)}</span></div></button>`}
+function draw(){
+ document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===game));
+ $('day').innerHTML=kd(at)+`<small>${at===today?'오늘':at-today+'일 뒤'}</small>`;$('back').hidden=at===today;$('date').value=at-today;$('date').setAttribute('aria-valuetext',kd(at));
+ const v=(games.find(g=>g.id===game).versions||[]).map(x=>({l:x.label,n:num(x.date)})).filter(x=>x.n>=at)[0];$('ver').hidden=!v;if(v)$('ver').innerHTML=`<i>${esc(v.l)}</i>업데이트 ${kd(v.n)}<span>${v.n===at?'이날':v.n-at+'일 뒤'}</span>`;
+ const l=all.filter(c=>c.gid===game),on=l.filter(c=>(c.s===null||c.s<=at)&&(c.e===null||c.e>=at)).sort((a,b)=>(a.e??1e9)-(b.e??1e9)),nx=l.filter(c=>c.s!==null&&c.s>at).sort((a,b)=>a.s-b.s);
+ const m=new Map;const rk=c=>['버전픽업','전반','후반'].indexOf(c.ph),vn=c=>c.ver.split('.').reduce((t,x)=>t*100+ +x,0);[...on,...nx].sort((a,b)=>vn(a)-vn(b)||rk(a)-rk(b)).forEach(c=>{const k=c.ver+' '+c.ph;m.has(k)?m.get(k).push(c):m.set(k,[c])});
+ $('view').innerHTML=[...m].map(([k,q])=>{const c=q[0],up=q.every(x=>x.s!==null&&x.s>at),vp=c.ph==='버전픽업';
+  return `<section class="grp ${up?'next':''} ${vp?'vp':''}"><h2>${esc(c.ver)} <em>${esc(c.ph)}</em>${vp?'<small>전반 + 후반</small>':''}${up?'':`<span>${at===today?'NOW':'이날'}</span>`}</h2><div class="cards">${q.map(card).join('')}</div></section>`}).join('')||'<p class="none">아직 알려진 픽업이 없어요.</p>'}
+const go=id=>{if(location.hash.slice(1)===id){game=id;draw()}else location.hash=id};
+const fromHash=()=>{const id=location.hash.slice(1);game=games.some(g=>g.id===id)?id:game||games[0].id;try{localStorage.setItem('pickup-game',game)}catch{}draw()};
+$('date').oninput=e=>{at=today+ +e.target.value;draw()};$('back').onclick=()=>{at=today;draw();$('date').focus()};
+$('view').onclick=e=>{const b=e.target.closest('.card');if(!b)return;const c=all[b.dataset.i];
+ $('info').innerHTML=`<div class="top" style="--c:${esc(c.color)}"><img src="faces/${esc(c.face)}.png" alt=""><div><b>${esc(c.name)}</b>${esc(c.gn)}${c.tag?', '+esc(c.tag):''}<br>${c.s===null?'':kd(c.s)+' ~ '}${c.e===null?'종료일 확인 중':kd(c.e)}</div></div>${(c.videos||[]).map(v=>`<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=${encodeURIComponent(v[0])}">${esc(v[1])}</a>`).join('')||'<p>노인픽 공략 영상은 아직 없어요.</p>'}<button id="shut">닫기</button>`;
+ $('info').showModal();$('shut').onclick=()=>$('info').close()};
+$('info').onclick=e=>{if(e.target===$('info'))$('info').close()};
+fetch('schedule.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+ games=d.games;all=games.flatMap(g=>g.pickups.flatMap(p=>p.chars.map(c=>({...c,s:num(p.start),e:num(p.end),tag:p.tag,ver:p.ver,ph:p.phase,g:g.short,gn:g.name,gid:g.id})))).filter(c=>c.e===null||c.e>=today);all.forEach((c,i)=>c.i=i);
+ $('date').max=Math.max(14,...all.map(c=>(c.e??today)-today));$('upd').textContent='한국 날짜 기준, '+d.updated.replaceAll('-','.')+' 업데이트';
+ $('tabs').innerHTML=games.map(g=>`<button id="g-${esc(g.id)}" data-id="${esc(g.id)}">${esc(g.short)}</button>`).join('');
+ $('tabs').onclick=e=>{const b=e.target.closest('button');if(b)go(b.dataset.id)};addEventListener('hashchange',fromHash);if(!location.hash)try{const k=localStorage.getItem('pickup-game');if(games.some(g=>g.id===k))game=k}catch{}fromHash()
+}).catch(()=>{$('view').textContent='일정을 불러오지 못했어요. 새로고침해 주세요.'});
+}
+</script></body></html>

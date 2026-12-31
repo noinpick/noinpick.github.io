@@ -61,6 +61,15 @@ nav{background:#1f1f1f;border-radius:999px;padding:4px;gap:2px}nav button{backgr
 input{-webkit-appearance:none;appearance:none;background:none}input::-webkit-slider-runnable-track{height:10px;border-radius:9px;background:#2e2e2e}input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-8px;border-radius:50%;background:#1ed760}input::-moz-range-track{height:10px;border-radius:9px;background:#2e2e2e}input::-moz-range-thumb{width:26px;height:26px;border:0;border-radius:50%;background:#1ed760}
 dialog{background:#1f1f1f;color:#ffffff}dialog a{background:#1ed760;color:#121212;border-radius:99px}dialog button,#back{background:#2e2e2e;border-radius:99px}footer{margin-top:16px}footer a{display:inline-flex;align-items:center;gap:9px;background:#1f1f1f;color:#fff;border-radius:99px;padding:0 18px 0 14px;font-size:15px;font-weight:800;text-decoration:none}footer a:hover{background:#2e2e2e}
 @media(max-width:560px){footer{flex-wrap:nowrap;gap:8px;font-size:12px}footer a{flex:none;font-size:14px;gap:7px;padding:0 14px 0 11px}}
+.old{margin-top:12px;background:#1f1f1f;border-radius:16px;overflow:hidden}
+.old summary{display:flex;align-items:center;gap:8px;min-height:54px;padding:0 16px;font-size:18px;font-weight:800;cursor:pointer;list-style:none}.old summary::-webkit-details-marker{display:none}
+.old summary small{font-size:14px;font-weight:700;color:#b3b3b3}.old summary svg{margin-left:auto;width:20px;height:20px;transition:transform .2s}.old[open] summary svg{transform:rotate(180deg)}
+.old summary:focus-visible,.fl button:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+.fl{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 12px}.fl button{display:grid;place-items:center;height:44px;min-width:44px;padding:0;border:0;border-radius:99px;background:#2e2e2e;color:#b3b3b3;font:800 14px/1 inherit;font-family:inherit;cursor:pointer}.fl button:first-child{padding:0 15px}.fl img{width:24px;height:24px;object-fit:contain}.fl button[aria-pressed=true]{background:#fff;color:#121212}.fl button:first-child[aria-pressed=true]{background:#1ed760}
+.old ul{margin:0;padding:0 14px 6px;list-style:none}.old li{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid #2b2b2b}.old li[hidden]{display:none}.old li>img{width:56px;height:56px;flex:none;border-radius:12px;background:#2e2e2e;object-fit:cover;object-position:top}
+.old li div{min-width:0}.old li b{display:flex;align-items:center;gap:6px;font-size:17px}.old li b img{width:20px;height:20px;object-fit:contain;flex:none}.old li small{display:block;margin-top:3px;font-size:13px;color:#b3b3b3}
+.old em{margin-left:auto;flex:none;font-style:normal;font-size:15px;font-weight:700;background:#2e2e2e;border-radius:99px;padding:6px 13px}.old em i{font-style:normal;font-weight:800;color:#1ed760}.old em.new{color:#b3b3b3}
+@media(prefers-reduced-motion:reduce){.old summary svg{transition:none}}
 </style></head><body><div class="wrap">
 <header><h1>픽업 일정</h1><img src="faces/grandpa.png" alt="노인픽 할배"></header>
 <nav id="tabs" aria-label="게임 고르기"></nav>
@@ -74,7 +83,7 @@ dialog{background:#1f1f1f;color:#ffffff}dialog a{background:#1ed760;color:#12121
 const $=i=>document.getElementById(i),DAY=864e5,esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const num=s=>s?Date.parse(s+'T00:00:00Z')/DAY:null,today=Math.floor((Date.now()+9*36e5)/DAY),D=n=>new Date(n*DAY);
 const md=n=>(D(n).getUTCMonth()+1)+'.'+D(n).getUTCDate(),kd=n=>`${D(n).getUTCMonth()+1}월 ${D(n).getUTCDate()}일 ${'일월화수목금토'[D(n).getUTCDay()]}`;
-let games=[],all=[],game='',at=today;
+let games=[],all=[],past=[],opened=false,game='',at=today;
 const range=c=>(c.s===null?'':md(c.s)+' ')+'~ '+(c.e===null?'확인 중':md(c.e));
 const left=c=>c.s!==null&&c.s>at?(c.s-at)+'일 뒤 시작':c.e===null?'진행 중':c.e===at?(at===today?'오늘 끝':'이날 끝'):(c.e-at)+'일 남음';
 function card(c){const on=c.s===null||c.s<=at,w=!on?0:c.e===null?100:Math.max(6,Math.min(100,(at-(c.s??at)+1)/(c.e-(c.s??at)+1)*100));
@@ -86,16 +95,20 @@ function draw(){
  const l=all.filter(c=>c.gid===game),on=l.filter(c=>(c.s===null||c.s<=at)&&(c.e===null||c.e>=at)).sort((a,b)=>(a.e??1e9)-(b.e??1e9)),nx=l.filter(c=>c.s!==null&&c.s>at).sort((a,b)=>a.s-b.s);
  const m=new Map;const rk=c=>['버전픽업','전반','후반'].indexOf(c.ph),vn=c=>c.ver.split('.').reduce((t,x)=>t*100+ +x,0);[...on,...nx].sort((a,b)=>vn(a)-vn(b)||rk(a)-rk(b)).forEach(c=>{const k=c.ver+' '+c.ph;m.has(k)?m.get(k).push(c):m.set(k,[c])});
  $('view').innerHTML=[...m].map(([k,q])=>{const c=q[0],up=q.every(x=>x.s!==null&&x.s>at),vp=c.ph==='버전픽업';
-  return `<section class="grp ${up?'next':''} ${vp?'vp':''}"><h2>${esc(c.ver)} <em>${esc(c.ph)}</em>${vp?'<small>전반 + 후반</small>':''}${up?'':`<span>${at===today?'NOW':'이날'}</span>`}</h2><div class="cards">${q.map(card).join('')}</div></section>`}).join('')||'<p class="none">아직 알려진 픽업이 없어요.</p>'}
+  return `<section class="grp ${up?'next':''} ${vp?'vp':''}"><h2>${esc(c.ver)} <em>${esc(c.ph)}</em>${vp?'<small>전반 + 후반</small>':''}${up?'':`<span>${at===today?'NOW':'이날'}</span>`}</h2><div class="cards">${q.map(card).join('')}</div></section>`}).join('')||'<p class="none">아직 알려진 픽업이 없어요.</p>';
+ $('view').insertAdjacentHTML('beforeend',old())}
+function old(){const l=past.filter(c=>c.gid===game);if(!l.length)return '';const E=games.find(g=>g.id===game).elements||{},ic=k=>`<img src="el/${esc(game)}-${esc(k)}.png" alt="${esc(E[k]||'')}">`;
+ return `<details class="old" ${opened?'open':''}><summary>지난 픽업 <small>${l.length}명</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="fl"><button data-el="" aria-pressed="true">전체</button>${Object.keys(E).filter(k=>l.some(c=>c.element===k)).map(k=>`<button data-el="${esc(k)}" aria-pressed="false">${ic(k)}</button>`).join('')}</div><ul>${l.map(c=>`<li data-el="${esc(c.element)}"><img src="faces/${esc(c.face)}.png" alt="" loading="lazy"><div><b>${esc(c.name)}${ic(c.element)}</b><small>출시 ${c.release.split('-').map(Number).join('.')}</small></div>${c.rerun==null?'':c.rerun?`<em>복각 <i>${c.rerun}</i>회</em>`:'<em class="new">신규</em>'}</li>`).join('')}</ul></details>`}
 const go=id=>{if(location.hash.slice(1)===id){game=id;draw()}else location.hash=id};
 const fromHash=()=>{const id=location.hash.slice(1);game=games.some(g=>g.id===id)?id:game||games[0].id;try{localStorage.setItem('pickup-game',game)}catch{}draw()};
 $('date').oninput=e=>{at=today+ +e.target.value;draw()};$('back').onclick=()=>{at=today;draw();$('date').focus()};
-$('view').onclick=e=>{const b=e.target.closest('.card');if(!b)return;const c=all[b.dataset.i];
+$('view').addEventListener('toggle',e=>{if(e.target.matches('.old'))opened=e.target.open},true);
+$('view').onclick=e=>{const f=e.target.closest('.fl button');if(f){const o=f.closest('.old'),k=f.dataset.el;o.querySelectorAll('.fl button').forEach(x=>x.setAttribute('aria-pressed',x===f));o.querySelectorAll('li').forEach(x=>x.hidden=!!k&&x.dataset.el!==k);return}const b=e.target.closest('.card');if(!b)return;const c=all[b.dataset.i];
  $('info').innerHTML=`<div class="top" style="--c:${esc(c.color)}"><img src="faces/${esc(c.face)}.png" alt=""><div><b>${esc(c.name)}</b>${esc(c.gn)}${c.tag?', '+esc(c.tag):''}<br>${c.s===null?'':kd(c.s)+' ~ '}${c.e===null?'종료일 확인 중':kd(c.e)}</div></div>${(c.videos||[]).map(v=>`<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=${encodeURIComponent(v[0])}">${esc(v[1])}</a>`).join('')||'<p>노인픽 공략 영상은 아직 없어요.</p>'}<button id="shut">닫기</button>`;
  $('info').showModal();$('shut').onclick=()=>$('info').close()};
 $('info').onclick=e=>{if(e.target===$('info'))$('info').close()};
 fetch('schedule.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
- games=d.games;all=games.flatMap(g=>g.pickups.flatMap(p=>p.chars.map(c=>({...c,s:num(p.start),e:num(p.end),tag:p.tag,ver:p.ver,ph:p.phase,g:g.short,gn:g.name,gid:g.id})))).filter(c=>c.e===null||c.e>=today);all.forEach((c,i)=>c.i=i);
+ games=d.games;all=games.flatMap(g=>g.pickups.flatMap(p=>p.chars.map(c=>({...c,s:num(p.start),e:num(p.end),tag:p.tag,ver:p.ver,ph:p.phase,g:g.short,gn:g.name,gid:g.id}))));const live=c=>c.e===null||c.e>=today,last=new Map;all.filter(c=>!live(c)&&c.release).sort((a,b)=>a.e-b.e).forEach(c=>last.set(c.gid+c.name,c));all=all.filter(live);all.forEach(c=>last.delete(c.gid+c.name));past=[...last.values()].sort((a,b)=>b.release.localeCompare(a.release));all.forEach((c,i)=>c.i=i);
  $('date').max=Math.max(14,...all.map(c=>(c.e??today)-today));$('upd').textContent='한국 날짜 기준, '+d.updated.replaceAll('-','.')+' 업데이트';
  $('tabs').innerHTML=games.map(g=>`<button id="g-${esc(g.id)}" data-id="${esc(g.id)}">${esc(g.short)}</button>`).join('');
  $('tabs').onclick=e=>{const b=e.target.closest('button');if(b)go(b.dataset.id)};addEventListener('hashchange',fromHash);if(!location.hash)try{const k=localStorage.getItem('pickup-game');if(games.some(g=>g.id===k))game=k}catch{}fromHash()

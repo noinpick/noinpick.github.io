@@ -22,7 +22,10 @@
          "7NRvdVfQeuc",
          "아나스타샤 가이드"
         ]
-       ]
+       ],
+       "element": "cryo",
+       "release": "2026-12-16",
+       "rerun": 0
       }
      ],
      "start": "2026-12-16",
@@ -41,7 +44,10 @@
          "nYEOViBufqg",
          "다니카 가이드"
         ]
-       ]
+       ],
+       "element": "electro",
+       "release": "2026-12-16",
+       "rerun": 0
       }
      ],
      "start": "2026-12-16",
@@ -54,7 +60,10 @@
       {
        "name": "바르카",
        "face": "varka",
-       "color": "#7dffca"
+       "color": "#7dffca",
+       "element": "anemo",
+       "release": "2026-02-25",
+       "rerun": 1
       }
      ],
      "start": "2027-01-05",
@@ -67,16 +76,48 @@
       {
        "name": "니콜",
        "face": "nicole",
-       "color": "#f0504a"
+       "color": "#f0504a",
+       "element": "pyro",
+       "release": "2026-05-20",
+       "rerun": 1
       }
      ],
      "start": "2027-01-05",
      "end": "2027-01-26",
      "ver": "7.3",
      "phase": "후반"
+    },
+    {
+     "chars": [
+      {
+       "name": "자백",
+       "face": "zibai",
+       "element": "geo",
+       "release": "2026-02-03",
+       "rerun": 1
+      },
+      {
+       "name": "린네아",
+       "face": "linnea",
+       "element": "geo",
+       "release": "2026-04-08",
+       "rerun": 1
+      }
+     ],
+     "start": "2026-11-24",
+     "end": "2026-12-15",
+     "ver": "7.2",
+     "phase": "후반"
     }
    ],
-   "short": "원신"
+   "short": "원신",
+   "elements": {
+    "geo": "바위",
+    "anemo": "바람",
+    "pyro": "불",
+    "electro": "번개",
+    "cryo": "얼음"
+   }
   },
   {
    "id": "zzz",
@@ -103,7 +144,10 @@
          "I_Yolv98c9E",
          "선브링어 사이클과 팁"
         ]
-       ]
+       ],
+       "element": "fire",
+       "release": "2026-12-02",
+       "rerun": 0
       },
       {
        "name": "로빈",
@@ -114,7 +158,10 @@
          "yVM6IRWeoMU",
          "로빈 가이드"
         ]
-       ]
+       ],
+       "element": "ether",
+       "release": "2026-12-02",
+       "rerun": 0
       }
      ],
      "start": "2026-12-02",
@@ -128,7 +175,10 @@
       {
        "name": "앨리스",
        "face": "alice",
-       "color": "#ffc531"
+       "color": "#ffc531",
+       "element": "physical",
+       "release": "2025-08-06",
+       "rerun": 1
       }
      ],
      "start": "2027-01-01",
@@ -147,7 +197,10 @@
          "Ax9RHuGB2KQ",
          "카프카 미리보기"
         ]
-       ]
+       ],
+       "element": "electric",
+       "release": "2027-01-01",
+       "rerun": 0
       }
      ],
      "start": "2027-01-01",
@@ -160,7 +213,10 @@
       {
        "name": "세실리아",
        "face": "cecilia",
-       "color": "#7dffca"
+       "color": "#7dffca",
+       "element": "wind",
+       "release": "2027-01-13",
+       "rerun": 0
       }
      ],
      "start": "2027-01-13",
@@ -173,16 +229,48 @@
       {
        "name": "비비안",
        "face": "vivian",
-       "color": "#a56bff"
+       "color": "#a56bff",
+       "element": "ether",
+       "release": "2025-04-23",
+       "rerun": 2
       }
      ],
      "start": "2027-01-13",
      "end": "2027-02-03",
      "ver": "3.5",
      "phase": "전반"
+    },
+    {
+     "chars": [
+      {
+       "name": "세베리안",
+       "face": "severian",
+       "element": "wind",
+       "release": "2026-11-11",
+       "rerun": 0
+      },
+      {
+       "name": "노르마",
+       "face": "norma",
+       "element": "fire",
+       "release": "2026-07-08",
+       "rerun": 1
+      }
+     ],
+     "start": "2026-11-11",
+     "end": "2026-12-01",
+     "ver": "3.3",
+     "phase": "후반"
     }
    ],
-   "short": "젠존제"
+   "short": "젠존제",
+   "elements": {
+    "physical": "물리",
+    "fire": "불",
+    "electric": "전기",
+    "ether": "에테르",
+    "wind": "바람"
+   }
   },
   {
    "id": "wuwa",
@@ -200,7 +288,10 @@
          "4yx7CuWuD-4",
          "안나 가이드"
         ]
-       ]
+       ],
+       "element": "fusion",
+       "release": "2026-12-22",
+       "rerun": 0
       },
       {
        "name": "에이메스",
@@ -211,7 +302,10 @@
          "rHIdvaEKpVg",
          "에이메스 복각 가이드"
         ]
-       ]
+       ],
+       "element": "fusion",
+       "release": "2026-02-05",
+       "rerun": 2
       },
       {
        "name": "모니에",
@@ -222,7 +316,10 @@
          "KmhdrdbJfYc",
          "모니에 복각 가이드"
         ]
-       ]
+       ],
+       "element": "fusion",
+       "release": "2026-01-15",
+       "rerun": 3
       }
      ],
      "start": "2026-12-22",
@@ -235,7 +332,10 @@
       {
        "name": "루시엘",
        "face": "luciel",
-       "color": "#f2f25a"
+       "color": "#f2f25a",
+       "element": "spectro",
+       "release": "2027-01-14",
+       "rerun": 0
       },
       {
        "name": "청초",
@@ -250,7 +350,10 @@
          "FmUI98g1GWA",
          "청초 뽑아야 할까?"
         ]
-       ]
+       ],
+       "element": "aero",
+       "release": "2026-08-20",
+       "rerun": 1
       },
       {
        "name": "데니아",
@@ -261,7 +364,10 @@
          "QFRJGGpvrE8",
          "데니아 가이드"
         ]
-       ]
+       ],
+       "element": "fusion",
+       "release": "2026-05-21",
+       "rerun": 2
       }
      ],
      "start": "2027-01-14",
@@ -280,7 +386,10 @@
          "YSpJycQ2-jY",
          "루시 스킬 가이드"
         ]
-       ]
+       ],
+       "element": "spectro",
+       "release": "2026-06-08",
+       "rerun": 1
       },
       {
        "name": "레베카",
@@ -291,7 +400,10 @@
          "zr6uYIT-5y4",
          "레베카 가이드"
         ]
-       ]
+       ],
+       "element": "electro",
+       "release": "2026-06-08",
+       "rerun": 1
       }
      ],
      "start": "2026-12-22",
@@ -299,9 +411,75 @@
      "tag": "버전픽업",
      "ver": "4.0",
      "phase": "버전픽업"
+    },
+    {
+     "chars": [
+      {
+       "name": "릴리",
+       "face": "lily",
+       "element": "spectro",
+       "release": "2026-11-12",
+       "rerun": 0
+      },
+      {
+       "name": "시그리카",
+       "face": "sigrika",
+       "element": "aero",
+       "release": "2026-03-19",
+       "rerun": 1
+      },
+      {
+       "name": "구원",
+       "face": "qiuyuan",
+       "element": "aero",
+       "release": "2025-10-30",
+       "rerun": 2
+      }
+     ],
+     "start": "2026-11-12",
+     "end": "2026-12-03",
+     "ver": "3.8",
+     "phase": "전반"
+    },
+    {
+     "chars": [
+      {
+       "name": "양양·현령",
+       "face": "yangyang",
+       "element": "havoc",
+       "release": "2026-07-10",
+       "rerun": 1
+      },
+      {
+       "name": "수수",
+       "face": "susu",
+       "element": "glacio",
+       "release": "2026-07-30",
+       "rerun": 1
+      },
+      {
+       "name": "히유키",
+       "face": "hiyuki",
+       "element": "glacio",
+       "release": "2026-04-30",
+       "rerun": 2
+      }
+     ],
+     "start": "2026-12-03",
+     "end": "2026-12-21",
+     "ver": "3.8",
+     "phase": "후반"
     }
    ],
-   "short": "명조"
+   "short": "명조",
+   "elements": {
+    "glacio": "응결",
+    "fusion": "용융",
+    "electro": "전도",
+    "aero": "기류",
+    "spectro": "회절",
+    "havoc": "인멸"
+   }
   },
   {
    "id": "hsr",
@@ -313,7 +491,10 @@
       {
        "name": "로빈 서머레토",
        "face": "robin-summer",
-       "color": "#5cc795"
+       "color": "#5cc795",
+       "element": "wind",
+       "release": "2026-08-26",
+       "rerun": 1
       }
      ],
      "start": "2026-12-23",
@@ -326,7 +507,10 @@
       {
        "name": "어벤츄린 웨이브",
        "face": "aventurine-wave",
-       "color": "#8a4fd0"
+       "color": "#8a4fd0",
+       "element": "quantum",
+       "release": "2026-09-12",
+       "rerun": 1
       }
      ],
      "start": "2027-01-13",
@@ -339,12 +523,18 @@
       {
        "name": "엘렌",
        "face": "ellen",
-       "color": "#4fe8cc"
+       "color": "#4fe8cc",
+       "element": "ice",
+       "release": "2026-12-23",
+       "rerun": 0
       },
       {
        "name": "아스트라",
        "face": "astra",
-       "color": "#8a4fd0"
+       "color": "#8a4fd0",
+       "element": "quantum",
+       "release": "2026-12-23",
+       "rerun": 0
       }
      ],
      "start": "2026-12-23",
@@ -352,9 +542,91 @@
      "tag": "버전픽업",
      "ver": "4.8",
      "phase": "버전픽업"
+    },
+    {
+     "chars": [
+      {
+       "name": "아하",
+       "face": "aha",
+       "element": "quantum",
+       "release": "2026-11-11",
+       "rerun": 0
+      }
+     ],
+     "start": "2026-11-11",
+     "end": "2026-12-22",
+     "ver": "4.7",
+     "phase": "버전픽업"
+    },
+    {
+     "chars": [
+      {
+       "name": "은랑 LV.999",
+       "face": "silverwolf999",
+       "element": "imaginary",
+       "release": "2026-04-22",
+       "rerun": 1
+      },
+      {
+       "name": "스파키",
+       "face": "sparxie",
+       "element": "fire",
+       "release": "2026-03-03",
+       "rerun": 2
+      },
+      {
+       "name": "효광",
+       "face": "yaoguang",
+       "element": "physical",
+       "release": "2026-02-13",
+       "rerun": 2
+      }
+     ],
+     "start": "2026-11-11",
+     "end": "2026-12-02",
+     "ver": "4.7",
+     "phase": "전반"
+    },
+    {
+     "chars": [
+      {
+       "name": "아케론",
+       "face": "acheron",
+       "element": "thunder",
+       "release": "2024-03-27",
+       "rerun": 3
+      },
+      {
+       "name": "단항·음월",
+       "face": "imbibitor",
+       "element": "imaginary",
+       "release": "2023-08-30",
+       "rerun": 3
+      },
+      {
+       "name": "경원",
+       "face": "jingyuan",
+       "element": "thunder",
+       "release": "2023-05-17",
+       "rerun": 3
+      }
+     ],
+     "start": "2026-12-02",
+     "end": "2026-12-22",
+     "ver": "4.7",
+     "phase": "후반"
     }
    ],
-   "short": "스타레일"
+   "short": "스타레일",
+   "elements": {
+    "quantum": "양자",
+    "thunder": "번개",
+    "imaginary": "허수",
+    "fire": "화염",
+    "physical": "물리",
+    "wind": "바람",
+    "ice": "얼음"
+   }
   }
  ]
 }

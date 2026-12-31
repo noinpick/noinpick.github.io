@@ -86,38 +86,492 @@
      "end": "2027-01-26",
      "ver": "7.3",
      "phase": "후반"
-    },
-    {
-     "chars": [
-      {
-       "name": "자백",
-       "face": "zibai",
-       "element": "geo",
-       "release": "2026-02-03",
-       "rerun": 1
-      },
-      {
-       "name": "린네아",
-       "face": "linnea",
-       "element": "geo",
-       "release": "2026-04-08",
-       "rerun": 1
-      }
-     ],
-     "start": "2026-11-24",
-     "end": "2026-12-15",
-     "ver": "7.2",
-     "phase": "후반"
     }
    ],
    "short": "원신",
    "elements": {
-    "geo": "바위",
-    "anemo": "바람",
     "pyro": "불",
+    "hydro": "물",
+    "anemo": "바람",
     "electro": "번개",
-    "cryo": "얼음"
-   }
+    "dendro": "풀",
+    "cryo": "얼음",
+    "geo": "바위"
+   },
+   "past": [
+    {
+     "name": "미탸",
+     "face": "genshin-10000136",
+     "element": "electro",
+     "release": "2026-11-04",
+     "rerun": 0,
+     "last": "2026-11-24"
+    },
+    {
+     "name": "베스나",
+     "face": "genshin-10000143",
+     "element": "anemo",
+     "release": "2026-09-23",
+     "rerun": 0,
+     "last": "2026-10-13"
+    },
+    {
+     "name": "보댜니차",
+     "face": "genshin-10000140",
+     "element": "hydro",
+     "release": "2026-09-23",
+     "rerun": 0,
+     "last": "2026-10-13"
+    },
+    {
+     "name": "오데트",
+     "face": "genshin-10000150",
+     "element": "cryo",
+     "release": "2026-08-12",
+     "rerun": 0,
+     "last": "2026-09-01"
+    },
+    {
+     "name": "산드로네",
+     "face": "genshin-10000133",
+     "element": "cryo",
+     "release": "2026-07-01",
+     "rerun": 0,
+     "last": "2026-07-21"
+    },
+    {
+     "name": "로엔",
+     "face": "genshin-10000129",
+     "element": "cryo",
+     "release": "2026-06-09",
+     "rerun": 0,
+     "last": "2026-06-30"
+    },
+    {
+     "name": "린네아",
+     "face": "linnea",
+     "element": "geo",
+     "release": "2026-04-08",
+     "rerun": 1,
+     "last": "2026-12-15"
+    },
+    {
+     "name": "자백",
+     "face": "zibai",
+     "element": "geo",
+     "release": "2026-02-03",
+     "rerun": 1,
+     "last": "2026-12-15"
+    },
+    {
+     "name": "콜롬비나",
+     "face": "genshin-10000125",
+     "element": "hydro",
+     "release": "2026-01-14",
+     "rerun": 1,
+     "last": "2026-08-11"
+    },
+    {
+     "name": "두린",
+     "face": "genshin-10000123",
+     "element": "pyro",
+     "release": "2025-12-03",
+     "rerun": 1,
+     "last": "2026-06-09"
+    },
+    {
+     "name": "네페르",
+     "face": "genshin-10000122",
+     "element": "dendro",
+     "release": "2025-10-22",
+     "rerun": 1,
+     "last": "2026-05-19"
+    },
+    {
+     "name": "플린스",
+     "face": "genshin-10000120",
+     "element": "electro",
+     "release": "2025-09-30",
+     "rerun": 2,
+     "last": "2026-09-22"
+    },
+    {
+     "name": "라우마",
+     "face": "genshin-10000119",
+     "element": "dendro",
+     "release": "2025-09-10",
+     "rerun": 1,
+     "last": "2026-05-19"
+    },
+    {
+     "name": "이네파",
+     "face": "genshin-10000116",
+     "element": "electro",
+     "release": "2025-07-30",
+     "rerun": 2,
+     "last": "2026-09-22"
+    },
+    {
+     "name": "스커크",
+     "face": "genshin-10000114",
+     "element": "cryo",
+     "release": "2025-06-18",
+     "rerun": 2,
+     "last": "2026-11-03"
+    },
+    {
+     "name": "에스코피에",
+     "face": "genshin-10000112",
+     "element": "cryo",
+     "release": "2025-05-07",
+     "rerun": 2,
+     "last": "2026-11-03"
+    },
+    {
+     "name": "바레사",
+     "face": "genshin-10000111",
+     "element": "electro",
+     "release": "2025-03-26",
+     "rerun": 2,
+     "last": "2026-12-15"
+    },
+    {
+     "name": "마비카",
+     "face": "genshin-10000106",
+     "element": "pyro",
+     "release": "2025-01-01",
+     "rerun": 2,
+     "last": "2026-06-30"
+    },
+    {
+     "name": "시틀라리",
+     "face": "genshin-10000107",
+     "element": "cryo",
+     "release": "2025-01-01",
+     "rerun": 2,
+     "last": "2026-07-21"
+    },
+    {
+     "name": "차스카",
+     "face": "genshin-10000104",
+     "element": "anemo",
+     "release": "2024-11-20",
+     "rerun": 3,
+     "last": "2026-12-15"
+    },
+    {
+     "name": "실로닌",
+     "face": "genshin-10000103",
+     "element": "geo",
+     "release": "2024-10-09",
+     "rerun": 3,
+     "last": "2026-12-15"
+    },
+    {
+     "name": "키니치",
+     "face": "genshin-10000101",
+     "element": "dendro",
+     "release": "2024-09-17",
+     "rerun": 2,
+     "last": "2026-12-15"
+    },
+    {
+     "name": "말라니",
+     "face": "genshin-10000102",
+     "element": "hydro",
+     "release": "2024-08-28",
+     "rerun": 2,
+     "last": "2026-12-15"
+    },
+    {
+     "name": "에밀리",
+     "face": "genshin-10000099",
+     "element": "dendro",
+     "release": "2024-08-06",
+     "rerun": 2,
+     "last": "2026-05-19"
+    },
+    {
+     "name": "시그윈",
+     "face": "genshin-10000095",
+     "element": "hydro",
+     "release": "2024-06-25",
+     "rerun": 2,
+     "last": "2026-05-19"
+    },
+    {
+     "name": "클로린드",
+     "face": "genshin-10000098",
+     "element": "electro",
+     "release": "2024-06-05",
+     "rerun": 2,
+     "last": "2026-05-19"
+    },
+    {
+     "name": "아를레키노",
+     "face": "genshin-10000096",
+     "element": "pyro",
+     "release": "2024-04-24",
+     "rerun": 3,
+     "last": "2026-09-01"
+    },
+    {
+     "name": "치오리",
+     "face": "genshin-10000094",
+     "element": "geo",
+     "release": "2024-03-13",
+     "rerun": 2,
+     "last": "2025-06-17"
+    },
+    {
+     "name": "한운",
+     "face": "genshin-10000093",
+     "element": "anemo",
+     "release": "2024-01-31",
+     "rerun": 1,
+     "last": "2025-04-15"
+    },
+    {
+     "name": "나비아",
+     "face": "genshin-10000091",
+     "element": "geo",
+     "release": "2023-12-20",
+     "rerun": 3,
+     "last": "2026-05-19"
+    },
+    {
+     "name": "푸리나",
+     "face": "genshin-10000089",
+     "element": "hydro",
+     "release": "2023-11-08",
+     "rerun": 4,
+     "last": "2026-11-24"
+    },
+    {
+     "name": "라이오슬리",
+     "face": "genshin-10000086",
+     "element": "cryo",
+     "release": "2023-10-17",
+     "rerun": 2,
+     "last": "2026-07-21"
+    },
+    {
+     "name": "느비예트",
+     "face": "genshin-10000087",
+     "element": "hydro",
+     "release": "2023-09-27",
+     "rerun": 3,
+     "last": "2026-02-24"
+    },
+    {
+     "name": "리니",
+     "face": "genshin-10000084",
+     "element": "pyro",
+     "release": "2023-08-16",
+     "rerun": 3,
+     "last": "2026-05-19"
+    },
+    {
+     "name": "백출",
+     "face": "genshin-10000082",
+     "element": "dendro",
+     "release": "2023-05-02",
+     "rerun": 3,
+     "last": "2025-02-11"
+    },
+    {
+     "name": "알하이탐",
+     "face": "genshin-10000078",
+     "element": "dendro",
+     "release": "2023-01-18",
+     "rerun": 3,
+     "last": "2025-09-30"
+    },
+    {
+     "name": "방랑자",
+     "face": "genshin-10000075",
+     "element": "anemo",
+     "release": "2022-12-07",
+     "rerun": 3,
+     "last": "2025-09-30"
+    },
+    {
+     "name": "나히다",
+     "face": "genshin-10000073",
+     "element": "dendro",
+     "release": "2022-11-02",
+     "rerun": 4,
+     "last": "2025-09-30"
+    },
+    {
+     "name": "닐루",
+     "face": "genshin-10000070",
+     "element": "hydro",
+     "release": "2022-10-14",
+     "rerun": 3,
+     "last": "2025-09-30"
+    },
+    {
+     "name": "사이노",
+     "face": "genshin-10000071",
+     "element": "electro",
+     "release": "2022-09-28",
+     "rerun": 4,
+     "last": "2026-07-21"
+    },
+    {
+     "name": "야란",
+     "face": "genshin-10000060",
+     "element": "hydro",
+     "release": "2022-05-31",
+     "rerun": 4,
+     "last": "2025-10-21"
+    },
+    {
+     "name": "카미사토 아야토",
+     "face": "genshin-10000066",
+     "element": "hydro",
+     "release": "2022-03-30",
+     "rerun": 3,
+     "last": "2025-06-17"
+    },
+    {
+     "name": "야에 미코",
+     "face": "genshin-10000058",
+     "element": "electro",
+     "release": "2022-02-16",
+     "rerun": 5,
+     "last": "2026-07-21"
+    },
+    {
+     "name": "신학",
+     "face": "genshin-10000063",
+     "element": "cryo",
+     "release": "2022-01-05",
+     "rerun": 3,
+     "last": "2025-07-08"
+    },
+    {
+     "name": "아라타키 이토",
+     "face": "genshin-10000057",
+     "element": "geo",
+     "release": "2021-12-14",
+     "rerun": 4,
+     "last": "2025-06-17"
+    },
+    {
+     "name": "산고노미야 코코미",
+     "face": "genshin-10000054",
+     "element": "hydro",
+     "release": "2021-09-21",
+     "rerun": 4,
+     "last": "2025-06-17"
+    },
+    {
+     "name": "라이덴 쇼군",
+     "face": "genshin-10000052",
+     "element": "electro",
+     "release": "2021-09-01",
+     "rerun": 6,
+     "last": "2026-08-11"
+    },
+    {
+     "name": "요이미야",
+     "face": "genshin-10000049",
+     "element": "pyro",
+     "release": "2021-08-10",
+     "rerun": 5,
+     "last": "2025-06-17"
+    },
+    {
+     "name": "카미사토 아야카",
+     "face": "genshin-10000002",
+     "element": "cryo",
+     "release": "2021-07-21",
+     "rerun": 4,
+     "last": "2025-06-17"
+    },
+    {
+     "name": "카에데하라 카즈하",
+     "face": "genshin-10000047",
+     "element": "anemo",
+     "release": "2021-06-29",
+     "rerun": 5,
+     "last": "2025-06-17"
+    },
+    {
+     "name": "유라",
+     "face": "genshin-10000051",
+     "element": "cryo",
+     "release": "2021-05-18",
+     "rerun": 4,
+     "last": "2026-03-17"
+    },
+    {
+     "name": "호두",
+     "face": "genshin-10000046",
+     "element": "pyro",
+     "release": "2021-03-02",
+     "rerun": 4,
+     "last": "2024-11-19"
+    },
+    {
+     "name": "소",
+     "face": "genshin-10000026",
+     "element": "anemo",
+     "release": "2021-02-03",
+     "rerun": 5,
+     "last": "2025-02-11"
+    },
+    {
+     "name": "감우",
+     "face": "genshin-10000037",
+     "element": "cryo",
+     "release": "2021-01-12",
+     "rerun": 4,
+     "last": "2025-02-11"
+    },
+    {
+     "name": "알베도",
+     "face": "genshin-10000038",
+     "element": "geo",
+     "release": "2020-12-23",
+     "rerun": 4,
+     "last": "2026-03-17"
+    },
+    {
+     "name": "종려",
+     "face": "genshin-10000030",
+     "element": "geo",
+     "release": "2020-12-01",
+     "rerun": 6,
+     "last": "2025-12-02"
+    },
+    {
+     "name": "타르탈리아",
+     "face": "genshin-10000033",
+     "element": "hydro",
+     "release": "2020-11-11",
+     "rerun": 5,
+     "last": "2025-02-11"
+    },
+    {
+     "name": "클레",
+     "face": "genshin-10000029",
+     "element": "pyro",
+     "release": "2020-10-20",
+     "rerun": 5,
+     "last": "2026-03-17"
+    },
+    {
+     "name": "벤티",
+     "face": "genshin-10000022",
+     "element": "anemo",
+     "release": "2020-09-28",
+     "rerun": 6,
+     "last": "2025-12-23"
+    }
+   ]
   },
   {
    "id": "zzz",
@@ -178,7 +632,7 @@
        "color": "#ffc531",
        "element": "physical",
        "release": "2025-08-06",
-       "rerun": 1
+       "rerun": 2
       }
      ],
      "start": "2027-01-01",
@@ -239,38 +693,340 @@
      "end": "2027-02-03",
      "ver": "3.5",
      "phase": "전반"
-    },
-    {
-     "chars": [
-      {
-       "name": "세베리안",
-       "face": "severian",
-       "element": "wind",
-       "release": "2026-11-11",
-       "rerun": 0
-      },
-      {
-       "name": "노르마",
-       "face": "norma",
-       "element": "fire",
-       "release": "2026-07-08",
-       "rerun": 1
-      }
-     ],
-     "start": "2026-11-11",
-     "end": "2026-12-01",
-     "ver": "3.3",
-     "phase": "후반"
     }
    ],
    "short": "젠존제",
    "elements": {
     "physical": "물리",
     "fire": "불",
+    "ice": "얼음",
     "electric": "전기",
+    "wind": "바람",
     "ether": "에테르",
-    "wind": "바람"
-   }
+    "lumen": "루멘"
+   },
+   "past": [
+    {
+     "name": "세베리안",
+     "face": "severian",
+     "element": "wind",
+     "release": "2026-11-11",
+     "rerun": 0,
+     "last": "2026-12-01"
+    },
+    {
+     "name": "피닉스",
+     "face": "zzz-1641",
+     "element": "fire",
+     "release": "2026-10-21",
+     "rerun": 0,
+     "last": "2026-11-11"
+    },
+    {
+     "name": "록시",
+     "face": "zzz-1621",
+     "element": "wind",
+     "release": "2026-09-30",
+     "rerun": 0,
+     "last": "2026-10-20"
+    },
+    {
+     "name": "클라렛",
+     "face": "zzz-1611",
+     "element": "electric",
+     "release": "2026-09-09",
+     "rerun": 0,
+     "last": "2026-09-30"
+    },
+    {
+     "name": "시그리드",
+     "face": "zzz-1591",
+     "element": "ice",
+     "release": "2026-08-19",
+     "rerun": 0,
+     "last": "2026-09-08"
+    },
+    {
+     "name": "레미엘",
+     "face": "zzz-1581",
+     "element": "lumen",
+     "release": "2026-07-29",
+     "rerun": 0,
+     "last": "2026-09-08"
+    },
+    {
+     "name": "노르마",
+     "face": "norma",
+     "element": "fire",
+     "release": "2026-07-08",
+     "rerun": 1,
+     "last": "2026-12-01"
+    },
+    {
+     "name": "벨리나",
+     "face": "zzz-1561",
+     "element": "wind",
+     "release": "2026-06-17",
+     "rerun": 1,
+     "last": "2026-11-11"
+    },
+    {
+     "name": "스타라이트·빌리",
+     "face": "zzz-1531",
+     "element": "physical",
+     "release": "2026-05-27",
+     "rerun": 0,
+     "last": "2026-06-16"
+    },
+    {
+     "name": "프로미아",
+     "face": "zzz-1541",
+     "element": "ice",
+     "release": "2026-05-06",
+     "rerun": 1,
+     "last": "2026-10-20"
+    },
+    {
+     "name": "시시아",
+     "face": "zzz-1521",
+     "element": "electric",
+     "release": "2026-04-15",
+     "rerun": 0,
+     "last": "2026-05-05"
+    },
+    {
+     "name": "남궁우",
+     "face": "zzz-1511",
+     "element": "ether",
+     "release": "2026-03-24",
+     "rerun": 1,
+     "last": "2026-09-30"
+    },
+    {
+     "name": "아리아",
+     "face": "zzz-1501",
+     "element": "ether",
+     "release": "2026-03-04",
+     "rerun": 1,
+     "last": "2026-08-19"
+    },
+    {
+     "name": "수나",
+     "face": "zzz-1491",
+     "element": "physical",
+     "release": "2026-02-06",
+     "rerun": 1,
+     "last": "2026-07-28"
+    },
+    {
+     "name": "엽빛나",
+     "face": "zzz-1431",
+     "element": "physical",
+     "release": "2025-12-30",
+     "rerun": 1,
+     "last": "2026-07-08"
+    },
+    {
+     "name": "자오",
+     "face": "zzz-1341",
+     "element": "ice",
+     "release": "2025-12-30",
+     "rerun": 0,
+     "last": "2026-02-05"
+    },
+    {
+     "name": "반악",
+     "face": "zzz-1471",
+     "element": "fire",
+     "release": "2025-12-17",
+     "rerun": 0,
+     "last": "2025-12-29"
+    },
+    {
+     "name": "다이아린",
+     "face": "zzz-1481",
+     "element": "physical",
+     "release": "2025-11-26",
+     "rerun": 1,
+     "last": "2026-09-08"
+    },
+    {
+     "name": "이드하리",
+     "face": "zzz-1051",
+     "element": "ice",
+     "release": "2025-11-05",
+     "rerun": 1,
+     "last": "2026-04-15"
+    },
+    {
+     "name": "루시아",
+     "face": "zzz-1451",
+     "element": "ether",
+     "release": "2025-10-15",
+     "rerun": 1,
+     "last": "2026-05-27"
+    },
+    {
+     "name": "오피&도깨비불",
+     "face": "zzz-1301",
+     "element": "fire",
+     "release": "2025-09-24",
+     "rerun": 1,
+     "last": "2026-06-16"
+    },
+    {
+     "name": "시드",
+     "face": "zzz-1461",
+     "element": "electric",
+     "release": "2025-09-04",
+     "rerun": 1,
+     "last": "2026-05-05"
+    },
+    {
+     "name": "유즈하",
+     "face": "zzz-1411",
+     "element": "physical",
+     "release": "2025-07-16",
+     "rerun": 2,
+     "last": "2026-09-08"
+    },
+    {
+     "name": "귤복복",
+     "face": "zzz-1391",
+     "element": "fire",
+     "release": "2025-06-25",
+     "rerun": 1,
+     "last": "2025-11-25"
+    },
+    {
+     "name": "의현",
+     "face": "zzz-1371",
+     "element": "ether",
+     "release": "2025-06-06",
+     "rerun": 1,
+     "last": "2026-03-04"
+    },
+    {
+     "name": "휴고",
+     "face": "zzz-1291",
+     "element": "ice",
+     "release": "2025-05-14",
+     "rerun": 1,
+     "last": "2025-12-17"
+    },
+    {
+     "name": "트리거",
+     "face": "zzz-1361",
+     "element": "electric",
+     "release": "2025-04-02",
+     "rerun": 1,
+     "last": "2025-09-24"
+    },
+    {
+     "name": "0호·엔비",
+     "face": "zzz-1381",
+     "element": "electric",
+     "release": "2025-03-12",
+     "rerun": 1,
+     "last": "2026-02-05"
+    },
+    {
+     "name": "이블린",
+     "face": "zzz-1321",
+     "element": "fire",
+     "release": "2025-02-12",
+     "rerun": 1,
+     "last": "2025-10-14"
+    },
+    {
+     "name": "아스트라",
+     "face": "zzz-1311",
+     "element": "ether",
+     "release": "2025-01-22",
+     "rerun": 2,
+     "last": "2026-02-05"
+    },
+    {
+     "name": "미야비",
+     "face": "zzz-1091",
+     "element": "ice",
+     "release": "2024-12-18",
+     "rerun": 1,
+     "last": "2025-08-06"
+    },
+    {
+     "name": "하루마사",
+     "face": "zzz-1201",
+     "element": "electric",
+     "release": "2024-12-18",
+     "rerun": 1,
+     "last": "2026-09-08"
+    },
+    {
+     "name": "라이터",
+     "face": "zzz-1161",
+     "element": "fire",
+     "release": "2024-11-27",
+     "rerun": 1,
+     "last": "2025-06-05"
+    },
+    {
+     "name": "야나기",
+     "face": "zzz-1221",
+     "element": "electric",
+     "release": "2024-11-06",
+     "rerun": 1,
+     "last": "2025-09-03"
+    },
+    {
+     "name": "버니스",
+     "face": "zzz-1171",
+     "element": "fire",
+     "release": "2024-10-16",
+     "rerun": 1,
+     "last": "2025-04-02"
+    },
+    {
+     "name": "카이사르",
+     "face": "zzz-1071",
+     "element": "physical",
+     "release": "2024-09-25",
+     "rerun": 1,
+     "last": "2025-07-15"
+    },
+    {
+     "name": "제인",
+     "face": "zzz-1261",
+     "element": "physical",
+     "release": "2024-09-04",
+     "rerun": 1,
+     "last": "2025-05-14"
+    },
+    {
+     "name": "청의",
+     "face": "zzz-1251",
+     "element": "electric",
+     "release": "2024-08-14",
+     "rerun": 1,
+     "last": "2025-03-11"
+    },
+    {
+     "name": "주연",
+     "face": "zzz-1241",
+     "element": "ether",
+     "release": "2024-07-24",
+     "rerun": 1,
+     "last": "2025-04-22"
+    },
+    {
+     "name": "엘렌",
+     "face": "zzz-1191",
+     "element": "ice",
+     "release": "2024-07-04",
+     "rerun": 2,
+     "last": "2025-12-29"
+    }
+   ]
   },
   {
    "id": "wuwa",
@@ -411,64 +1167,6 @@
      "tag": "버전픽업",
      "ver": "4.0",
      "phase": "버전픽업"
-    },
-    {
-     "chars": [
-      {
-       "name": "릴리",
-       "face": "lily",
-       "element": "spectro",
-       "release": "2026-11-12",
-       "rerun": 0
-      },
-      {
-       "name": "시그리카",
-       "face": "sigrika",
-       "element": "aero",
-       "release": "2026-03-19",
-       "rerun": 1
-      },
-      {
-       "name": "구원",
-       "face": "qiuyuan",
-       "element": "aero",
-       "release": "2025-10-30",
-       "rerun": 2
-      }
-     ],
-     "start": "2026-11-12",
-     "end": "2026-12-03",
-     "ver": "3.8",
-     "phase": "전반"
-    },
-    {
-     "chars": [
-      {
-       "name": "양양·현령",
-       "face": "yangyang",
-       "element": "havoc",
-       "release": "2026-07-10",
-       "rerun": 1
-      },
-      {
-       "name": "수수",
-       "face": "susu",
-       "element": "glacio",
-       "release": "2026-07-30",
-       "rerun": 1
-      },
-      {
-       "name": "히유키",
-       "face": "hiyuki",
-       "element": "glacio",
-       "release": "2026-04-30",
-       "rerun": 2
-      }
-     ],
-     "start": "2026-12-03",
-     "end": "2026-12-21",
-     "ver": "3.8",
-     "phase": "후반"
     }
    ],
    "short": "명조",
@@ -479,7 +1177,281 @@
     "aero": "기류",
     "spectro": "회절",
     "havoc": "인멸"
-   }
+   },
+   "past": [
+    {
+     "name": "릴리",
+     "face": "lily",
+     "element": "spectro",
+     "release": "2026-11-12",
+     "rerun": 0,
+     "last": "2026-12-03"
+    },
+    {
+     "name": "쇄명",
+     "face": "wuwa-1312",
+     "element": "electro",
+     "release": "2026-10-22",
+     "rerun": 0,
+     "last": "2026-11-11"
+    },
+    {
+     "name": "여우의 별자리",
+     "face": "wuwa-1311",
+     "element": "electro",
+     "release": "2026-09-30",
+     "rerun": 0,
+     "last": "2026-10-22"
+    },
+    {
+     "name": "경연",
+     "face": "wuwa-1212",
+     "element": "fusion",
+     "release": "2026-09-10",
+     "rerun": 0,
+     "last": "2026-09-29"
+    },
+    {
+     "name": "수수",
+     "face": "susu",
+     "element": "glacio",
+     "release": "2026-07-30",
+     "rerun": 1,
+     "last": "2026-12-21"
+    },
+    {
+     "name": "양양·현령",
+     "face": "yangyang",
+     "element": "havoc",
+     "release": "2026-07-10",
+     "rerun": 1,
+     "last": "2026-12-21"
+    },
+    {
+     "name": "루실라",
+     "face": "wuwa-1109",
+     "element": "glacio",
+     "release": "2026-06-13",
+     "rerun": 1,
+     "last": "2026-11-11"
+    },
+    {
+     "name": "히유키",
+     "face": "hiyuki",
+     "element": "glacio",
+     "release": "2026-04-30",
+     "rerun": 2,
+     "last": "2026-12-21"
+    },
+    {
+     "name": "시그리카",
+     "face": "sigrika",
+     "element": "aero",
+     "release": "2026-03-19",
+     "rerun": 1,
+     "last": "2026-12-03"
+    },
+    {
+     "name": "루크·헤르센",
+     "face": "wuwa-1510",
+     "element": "spectro",
+     "release": "2026-02-26",
+     "rerun": 1,
+     "last": "2026-07-30"
+    },
+    {
+     "name": "린네",
+     "face": "wuwa-1509",
+     "element": "spectro",
+     "release": "2025-12-25",
+     "rerun": 3,
+     "last": "2026-11-11"
+    },
+    {
+     "name": "치사",
+     "face": "wuwa-1508",
+     "element": "havoc",
+     "release": "2025-11-20",
+     "rerun": 3,
+     "last": "2026-10-22"
+    },
+    {
+     "name": "구원",
+     "face": "qiuyuan",
+     "element": "aero",
+     "release": "2025-10-30",
+     "rerun": 2,
+     "last": "2026-12-03"
+    },
+    {
+     "name": "갈브레나",
+     "face": "wuwa-1208",
+     "element": "fusion",
+     "release": "2025-10-09",
+     "rerun": 1,
+     "last": "2026-03-18"
+    },
+    {
+     "name": "유노",
+     "face": "wuwa-1410",
+     "element": "aero",
+     "release": "2025-09-17",
+     "rerun": 3,
+     "last": "2026-10-22"
+    },
+    {
+     "name": "아우구스타",
+     "face": "wuwa-1306",
+     "element": "electro",
+     "release": "2025-08-28",
+     "rerun": 1,
+     "last": "2026-02-04"
+    },
+    {
+     "name": "플로로",
+     "face": "wuwa-1608",
+     "element": "havoc",
+     "release": "2025-07-24",
+     "rerun": 2,
+     "last": "2026-06-07"
+    },
+    {
+     "name": "루파",
+     "face": "wuwa-1207",
+     "element": "fusion",
+     "release": "2025-07-03",
+     "rerun": 2,
+     "last": "2026-02-26"
+    },
+    {
+     "name": "카르티시아",
+     "face": "wuwa-1409",
+     "element": "aero",
+     "release": "2025-06-12",
+     "rerun": 2,
+     "last": "2026-07-09"
+    },
+    {
+     "name": "샤콘",
+     "face": "wuwa-1407",
+     "element": "aero",
+     "release": "2025-05-22",
+     "rerun": 2,
+     "last": "2026-01-15"
+    },
+    {
+     "name": "젠니",
+     "face": "wuwa-1507",
+     "element": "spectro",
+     "release": "2025-04-29",
+     "rerun": 2,
+     "last": "2026-04-29"
+    },
+    {
+     "name": "칸타렐라",
+     "face": "wuwa-1607",
+     "element": "havoc",
+     "release": "2025-03-27",
+     "rerun": 2,
+     "last": "2025-12-24"
+    },
+    {
+     "name": "브렌트",
+     "face": "wuwa-1206",
+     "element": "fusion",
+     "release": "2025-03-06",
+     "rerun": 3,
+     "last": "2026-12-21"
+    },
+    {
+     "name": "페비",
+     "face": "wuwa-1506",
+     "element": "spectro",
+     "release": "2025-02-13",
+     "rerun": 4,
+     "last": "2026-12-21"
+    },
+    {
+     "name": "로코코",
+     "face": "wuwa-1606",
+     "element": "havoc",
+     "release": "2025-01-23",
+     "rerun": 3,
+     "last": "2026-12-21"
+    },
+    {
+     "name": "카를로타",
+     "face": "wuwa-1107",
+     "element": "glacio",
+     "release": "2025-01-02",
+     "rerun": 2,
+     "last": "2025-09-17"
+    },
+    {
+     "name": "카멜리아",
+     "face": "wuwa-1603",
+     "element": "havoc",
+     "release": "2024-11-14",
+     "rerun": 2,
+     "last": "2026-12-21"
+    },
+    {
+     "name": "파수인",
+     "face": "wuwa-1505",
+     "element": "spectro",
+     "release": "2024-09-29",
+     "rerun": 2,
+     "last": "2025-09-17"
+    },
+    {
+     "name": "상리요",
+     "face": "wuwa-1305",
+     "element": "electro",
+     "release": "2024-09-07",
+     "rerun": 3,
+     "last": "2026-08-19"
+    },
+    {
+     "name": "절지",
+     "face": "wuwa-1105",
+     "element": "glacio",
+     "release": "2024-08-15",
+     "rerun": 3,
+     "last": "2026-08-19"
+    },
+    {
+     "name": "장리",
+     "face": "wuwa-1205",
+     "element": "fusion",
+     "release": "2024-07-22",
+     "rerun": 3,
+     "last": "2026-08-19"
+    },
+    {
+     "name": "금희",
+     "face": "wuwa-1304",
+     "element": "spectro",
+     "release": "2024-06-28",
+     "rerun": 3,
+     "last": "2026-08-19"
+    },
+    {
+     "name": "음림",
+     "face": "wuwa-1302",
+     "element": "electro",
+     "release": "2024-06-06",
+     "rerun": 3,
+     "last": "2026-08-19"
+    },
+    {
+     "name": "기염",
+     "face": "wuwa-1404",
+     "element": "aero",
+     "release": "2024-05-23",
+     "rerun": 3,
+     "last": "2026-08-19"
+    }
+   ]
   },
   {
    "id": "hsr",
@@ -542,79 +1514,6 @@
      "tag": "버전픽업",
      "ver": "4.8",
      "phase": "버전픽업"
-    },
-    {
-     "chars": [
-      {
-       "name": "아하",
-       "face": "aha",
-       "element": "quantum",
-       "release": "2026-11-11",
-       "rerun": 0
-      }
-     ],
-     "start": "2026-11-11",
-     "end": "2026-12-22",
-     "ver": "4.7",
-     "phase": "버전픽업"
-    },
-    {
-     "chars": [
-      {
-       "name": "은랑 LV.999",
-       "face": "silverwolf999",
-       "element": "imaginary",
-       "release": "2026-04-22",
-       "rerun": 1
-      },
-      {
-       "name": "스파키",
-       "face": "sparxie",
-       "element": "fire",
-       "release": "2026-03-03",
-       "rerun": 2
-      },
-      {
-       "name": "효광",
-       "face": "yaoguang",
-       "element": "physical",
-       "release": "2026-02-13",
-       "rerun": 2
-      }
-     ],
-     "start": "2026-11-11",
-     "end": "2026-12-02",
-     "ver": "4.7",
-     "phase": "전반"
-    },
-    {
-     "chars": [
-      {
-       "name": "아케론",
-       "face": "acheron",
-       "element": "thunder",
-       "release": "2024-03-27",
-       "rerun": 3
-      },
-      {
-       "name": "단항·음월",
-       "face": "imbibitor",
-       "element": "imaginary",
-       "release": "2023-08-30",
-       "rerun": 3
-      },
-      {
-       "name": "경원",
-       "face": "jingyuan",
-       "element": "thunder",
-       "release": "2023-05-17",
-       "rerun": 3
-      }
-     ],
-     "start": "2026-12-02",
-     "end": "2026-12-22",
-     "ver": "4.7",
-     "phase": "후반"
     }
    ],
    "short": "스타레일",
@@ -626,7 +1525,433 @@
     "physical": "물리",
     "wind": "바람",
     "ice": "얼음"
-   }
+   },
+   "past": [
+    {
+     "name": "아하",
+     "face": "aha",
+     "element": "quantum",
+     "release": "2026-11-11",
+     "rerun": 0,
+     "last": "2026-12-22"
+    },
+    {
+     "name": "펄",
+     "face": "hsr-1503",
+     "element": "ice",
+     "release": "2026-09-28",
+     "rerun": 0,
+     "last": "2026-11-10"
+    },
+    {
+     "name": "히메코·노바",
+     "face": "hsr-1510",
+     "element": "fire",
+     "release": "2026-07-15",
+     "rerun": 0,
+     "last": "2026-08-25"
+    },
+    {
+     "name": "천야·블레이드",
+     "face": "hsr-1507",
+     "element": "fire",
+     "release": "2026-06-01",
+     "rerun": 1,
+     "last": "2026-11-10"
+    },
+    {
+     "name": "에바네시아",
+     "face": "hsr-1505",
+     "element": "physical",
+     "release": "2026-05-13",
+     "rerun": 1,
+     "last": "2026-10-21"
+    },
+    {
+     "name": "은랑 LV.999",
+     "face": "silverwolf999",
+     "element": "imaginary",
+     "release": "2026-04-22",
+     "rerun": 1,
+     "last": "2026-12-02"
+    },
+    {
+     "name": "애쉬베일",
+     "face": "hsr-1504",
+     "element": "thunder",
+     "release": "2026-03-25",
+     "rerun": 1,
+     "last": "2026-09-28"
+    },
+    {
+     "name": "스파키",
+     "face": "sparxie",
+     "element": "fire",
+     "release": "2026-03-03",
+     "rerun": 2,
+     "last": "2026-12-02"
+    },
+    {
+     "name": "효광",
+     "face": "yaoguang",
+     "element": "physical",
+     "release": "2026-02-13",
+     "rerun": 2,
+     "last": "2026-12-02"
+    },
+    {
+     "name": "달리아",
+     "face": "hsr-1321",
+     "element": "fire",
+     "release": "2025-12-17",
+     "rerun": 1,
+     "last": "2026-05-13"
+    },
+    {
+     "name": "키레네",
+     "face": "hsr-1415",
+     "element": "ice",
+     "release": "2025-11-05",
+     "rerun": 1,
+     "last": "2026-07-14"
+    },
+    {
+     "name": "단항·등황",
+     "face": "hsr-1414",
+     "element": "physical",
+     "release": "2025-10-15",
+     "rerun": 1,
+     "last": "2026-08-05"
+    },
+    {
+     "name": "에버나이트",
+     "face": "hsr-1413",
+     "element": "ice",
+     "release": "2025-09-24",
+     "rerun": 2,
+     "last": "2026-08-05"
+    },
+    {
+     "name": "케리드라",
+     "face": "hsr-1412",
+     "element": "wind",
+     "release": "2025-09-02",
+     "rerun": 2,
+     "last": "2026-08-25"
+    },
+    {
+     "name": "히실렌스",
+     "face": "hsr-1410",
+     "element": "physical",
+     "release": "2025-08-13",
+     "rerun": 1,
+     "last": "2026-03-03"
+    },
+    {
+     "name": "파이논",
+     "face": "hsr-1408",
+     "element": "physical",
+     "release": "2025-07-02",
+     "rerun": 2,
+     "last": "2026-07-14"
+    },
+    {
+     "name": "사이퍼",
+     "face": "hsr-1406",
+     "element": "quantum",
+     "release": "2025-06-11",
+     "rerun": 1,
+     "last": "2025-12-16"
+    },
+    {
+     "name": "히아킨",
+     "face": "hsr-1409",
+     "element": "wind",
+     "release": "2025-05-21",
+     "rerun": 3,
+     "last": "2026-09-12"
+    },
+    {
+     "name": "아낙사",
+     "face": "hsr-1405",
+     "element": "wind",
+     "release": "2025-04-30",
+     "rerun": 2,
+     "last": "2026-08-25"
+    },
+    {
+     "name": "카스토리스",
+     "face": "hsr-1407",
+     "element": "quantum",
+     "release": "2025-04-09",
+     "rerun": 2,
+     "last": "2026-05-13"
+    },
+    {
+     "name": "마이데이",
+     "face": "hsr-1404",
+     "element": "imaginary",
+     "release": "2025-03-19",
+     "rerun": 1,
+     "last": "2025-12-16"
+    },
+    {
+     "name": "트리비",
+     "face": "hsr-1403",
+     "element": "quantum",
+     "release": "2025-02-26",
+     "rerun": 3,
+     "last": "2026-06-01"
+    },
+    {
+     "name": "아글라이아",
+     "face": "hsr-1402",
+     "element": "thunder",
+     "release": "2025-02-05",
+     "rerun": 2,
+     "last": "2026-02-12"
+    },
+    {
+     "name": "더 헤르타",
+     "face": "hsr-1401",
+     "element": "ice",
+     "release": "2025-01-15",
+     "rerun": 2,
+     "last": "2025-10-15"
+    },
+    {
+     "name": "망귀인",
+     "face": "hsr-1225",
+     "element": "fire",
+     "release": "2024-12-25",
+     "rerun": 2,
+     "last": "2026-01-28"
+    },
+    {
+     "name": "선데이",
+     "face": "hsr-1313",
+     "element": "imaginary",
+     "release": "2024-12-04",
+     "rerun": 3,
+     "last": "2026-06-01"
+    },
+    {
+     "name": "라파",
+     "face": "hsr-1317",
+     "element": "imaginary",
+     "release": "2024-10-23",
+     "rerun": 1,
+     "last": "2026-03-24"
+    },
+    {
+     "name": "영사",
+     "face": "hsr-1222",
+     "element": "fire",
+     "release": "2024-10-02",
+     "rerun": 2,
+     "last": "2026-01-28"
+    },
+    {
+     "name": "비소",
+     "face": "hsr-1220",
+     "element": "wind",
+     "release": "2024-09-10",
+     "rerun": 2,
+     "last": "2026-06-01"
+    },
+    {
+     "name": "초구",
+     "face": "hsr-1218",
+     "element": "fire",
+     "release": "2024-08-21",
+     "rerun": 1,
+     "last": "2025-04-30"
+    },
+    {
+     "name": "운리",
+     "face": "hsr-1221",
+     "element": "physical",
+     "release": "2024-07-31",
+     "rerun": 1,
+     "last": "2025-03-19"
+    },
+    {
+     "name": "제이드",
+     "face": "hsr-1314",
+     "element": "quantum",
+     "release": "2024-07-10",
+     "rerun": 1,
+     "last": "2025-02-05"
+    },
+    {
+     "name": "반디",
+     "face": "hsr-1310",
+     "element": "fire",
+     "release": "2024-06-19",
+     "rerun": 4,
+     "last": "2026-05-13"
+    },
+    {
+     "name": "부트힐",
+     "face": "hsr-1315",
+     "element": "physical",
+     "release": "2024-05-29",
+     "rerun": 2,
+     "last": "2026-04-21"
+    },
+    {
+     "name": "로빈",
+     "face": "hsr-1309",
+     "element": "physical",
+     "release": "2024-05-08",
+     "rerun": 2,
+     "last": "2025-02-25"
+    },
+    {
+     "name": "어벤츄린",
+     "face": "hsr-1304",
+     "element": "imaginary",
+     "release": "2024-04-17",
+     "rerun": 2,
+     "last": "2026-08-25"
+    },
+    {
+     "name": "아케론",
+     "face": "acheron",
+     "element": "thunder",
+     "release": "2024-03-27",
+     "rerun": 3,
+     "last": "2026-12-22"
+    },
+    {
+     "name": "스파클",
+     "face": "hsr-1306",
+     "element": "quantum",
+     "release": "2024-02-29",
+     "rerun": 3,
+     "last": "2026-03-24"
+    },
+    {
+     "name": "블랙 스완",
+     "face": "hsr-1307",
+     "element": "wind",
+     "release": "2024-02-06",
+     "rerun": 2,
+     "last": "2026-03-03"
+    },
+    {
+     "name": "Dr. 레이시오",
+     "face": "hsr-1305",
+     "element": "imaginary",
+     "release": "2024-01-17",
+     "rerun": 1,
+     "last": "2025-05-20"
+    },
+    {
+     "name": "완·매",
+     "face": "hsr-1303",
+     "element": "ice",
+     "release": "2023-12-27",
+     "rerun": 1,
+     "last": "2024-07-10"
+    },
+    {
+     "name": "아젠티",
+     "face": "hsr-1302",
+     "element": "physical",
+     "release": "2023-12-06",
+     "rerun": 1,
+     "last": "2024-07-30"
+    },
+    {
+     "name": "곽향",
+     "face": "hsr-1217",
+     "element": "wind",
+     "release": "2023-11-15",
+     "rerun": 2,
+     "last": "2025-04-08"
+    },
+    {
+     "name": "토파즈&복순이",
+     "face": "hsr-1112",
+     "element": "fire",
+     "release": "2023-10-27",
+     "rerun": 2,
+     "last": "2024-10-22"
+    },
+    {
+     "name": "경류",
+     "face": "hsr-1212",
+     "element": "ice",
+     "release": "2023-10-11",
+     "rerun": 2,
+     "last": "2025-08-12"
+    },
+    {
+     "name": "부현",
+     "face": "hsr-1208",
+     "element": "quantum",
+     "release": "2023-09-20",
+     "rerun": 1,
+     "last": "2024-06-18"
+    },
+    {
+     "name": "단항·음월",
+     "face": "imbibitor",
+     "element": "imaginary",
+     "release": "2023-08-30",
+     "rerun": 3,
+     "last": "2026-12-22"
+    },
+    {
+     "name": "카프카",
+     "face": "hsr-1005",
+     "element": "thunder",
+     "release": "2023-08-09",
+     "rerun": 3,
+     "last": "2025-09-02"
+    },
+    {
+     "name": "블레이드",
+     "face": "hsr-1205",
+     "element": "wind",
+     "release": "2023-07-19",
+     "rerun": 2,
+     "last": "2025-08-12"
+    },
+    {
+     "name": "나찰",
+     "face": "hsr-1203",
+     "element": "imaginary",
+     "release": "2023-06-28",
+     "rerun": 1,
+     "last": "2024-04-17"
+    },
+    {
+     "name": "은랑",
+     "face": "hsr-1006",
+     "element": "quantum",
+     "release": "2023-06-07",
+     "rerun": 3,
+     "last": "2025-09-23"
+    },
+    {
+     "name": "경원",
+     "face": "jingyuan",
+     "element": "thunder",
+     "release": "2023-05-17",
+     "rerun": 3,
+     "last": "2026-12-22"
+    },
+    {
+     "name": "제레",
+     "face": "hsr-1102",
+     "element": "quantum",
+     "release": "2023-04-26",
+     "rerun": 1,
+     "last": "2023-11-14"
+    }
+   ]
   }
  ]
 }

@@ -324,6 +324,19 @@
     {
      "chars": [
       {
+       "name": "어벤츄린 웨이브",
+       "face": "aventurine-wave",
+       "color": "#8a4fd0"
+      }
+     ],
+     "start": "2027-01-13",
+     "end": "2027-02-01",
+     "ver": "4.8",
+     "phase": "후반"
+    },
+    {
+     "chars": [
+      {
        "name": "엘렌",
        "face": "ellen",
        "color": "#4fe8cc"
